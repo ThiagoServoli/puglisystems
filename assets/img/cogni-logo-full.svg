@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 180">
+  <rect x="10" y="10" width="160" height="160" rx="34" fill="#0A0A0A" stroke="#232323" stroke-width="1.5"/>
+  <path d="M129 62c-9.4-13.1-25-20.6-41.2-20.6-29.9 0-54.1 24.2-54.1 54.1s24.2 54.1 54.1 54.1c17.1 0 33-8.1 42.8-21.9"
+        fill="none" stroke="#39FF88" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="136" cy="128" r="7.2" fill="#39FF88"/>
+  <text x="204" y="118" font-family="Space Grotesk, sans-serif" font-weight="700"
+        font-size="70" letter-spacing="0" fill="#F5F5F5">COGNI</text>
+</svg>

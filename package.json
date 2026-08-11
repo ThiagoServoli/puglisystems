@@ -1,0 +1,9 @@
+{
+  "name": "pugli-systems-site",
+  "version": "1.0.0",
+  "description": "Site institucional estático da Pugli Systems.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000"
+  }
+}

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pugli Systems — Tecnologia para resolver problemas reais</title>
+<meta name="description" content="A Pugli Systems cria sistemas e soluções inteligentes para transformar problemas complexos em soluções simples, automáticas e eficientes.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pugli Systems — Tecnologia para resolver problemas reais">
+<meta property="og:description" content="A Pugli Systems cria sistemas e soluções inteligentes para transformar problemas complexos em soluções simples, automáticas e eficientes.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="assets/img/logo-full-light-3000.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/logo-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div class="grain"></div>
+<div class="spotlight" id="spotlight"></div>
+
+<header id="site-header">
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="Pugli Systems — página inicial">
+      <svg class="logo-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#146EF5"/>
+        <path d="M22 46V18h13c6.6 0 11 4.2 11 10.2S41.6 38 35 38h-6.5v8z" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" fill="none"/>
+        <circle cx="42" cy="24" r="2.6" fill="#FFFFFF"/>
+      </svg>
+      PUGLI SYSTEMS
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#empresa">Empresa</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#visao">Visão</a>
+    </nav>
+    <div class="header-right">
+      <a href="cogni.html" class="btn btn-outline">Conheça a Cogni</a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#empresa" class="mnav-link">Empresa</a>
+  <a href="#solucoes" class="mnav-link">Soluções</a>
+  <a href="#visao" class="mnav-link">Visão</a>
+  <a href="cogni.html" class="btn btn-primary mnav-link">Conheça a Cogni</a>
+</div>
+
+<main id="topo">
+
+  <!-- HERO -->
+  <section class="hero" id="heroSection">
+    <div class="wrap">
+      <div class="hero-content">
+        <div class="eyebrow">PUGLI SYSTEMS</div>
+        <h1 class="hero-title" id="heroTitle">
+          <span class="word"><span>Construímos</span></span> <span class="word"><span>tecnologia</span></span> <span class="word"><span>que</span></span> <span class="word"><b><span>resolve</span></b></span> <span class="word"><span>problemas</span></span> <span class="word"><span>reais.</span></span>
+        </h1>
+        <p class="hero-sub">Criamos sistemas inteligentes para transformar problemas complexos em soluções simples, automáticas e eficientes.</p>
+        <div class="hero-ctas">
+          <a href="cogni.html" class="btn btn-primary">Conheça a Cogni <span class="btn-arrow">→</span></a>
+          <a href="#empresa" class="btn btn-outline">Conheça a Pugli <span class="btn-arrow">→</span></a>
+        </div>
+        <div class="scroll-cue"><span>role para explorar</span><span class="line"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2 — PROBLEMA -->
+  <section class="section" id="problema">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">O mundo está cheio de complexidade</div>
+        <h2>Empresas não precisam de mais sistemas.<br>Precisam de sistemas que resolvam.</h2>
+        <p class="section-text">Empresas acumulam ferramentas, processos, informações e tarefas todos os dias. Quanto mais a operação cresce, mais difícil fica conectar tudo isso.</p>
+      </div>
+      <div class="problem-visual" id="problemVisual">
+        <svg class="problem-lines" viewBox="0 0 900 280" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="140" y1="40" x2="330" y2="120"/>
+          <line x1="330" y1="120" x2="520" y2="70"/>
+          <line x1="330" y1="120" x2="470" y2="220"/>
+          <line x1="470" y1="220" x2="680" y2="180"/>
+          <line x1="520" y1="70" x2="760" y2="60"/>
+        </svg>
+        <div class="p-chip" style="left:6%;top:8%;">Documentos</div>
+        <div class="p-chip" style="left:32%;top:38%;">Tarefas</div>
+        <div class="p-chip" style="left:55%;top:6%;">Clientes</div>
+        <div class="p-chip" style="left:48%;top:70%;">Processos</div>
+        <div class="p-chip" style="left:72%;top:56%;">Dados</div>
+        <div class="p-chip" style="left:82%;top:12%;">Sistemas</div>
+      </div>
+      <div class="clarity-tag reveal"><b>Complexidade</b><span class="arrow">→</span><b>clareza</b></div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3 — O QUE FAZEMOS -->
+  <section class="section" id="solucoes">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">O que fazemos</div>
+        <h2>Criamos sistemas que entendem o trabalho.</h2>
+        <p class="section-text">A Pugli Systems desenvolve soluções capazes de compreender processos, identificar problemas e transformar informações em ações.</p>
+      </div>
+      <div class="flow" id="flowList">
+        <div class="flow-step"><div class="flow-dot"><span>01</span></div><div class="flow-body"><h3>Entender</h3><p>Compreender o contexto real da operação, sem depender de configurações complicadas.</p></div></div>
+        <div class="flow-step"><div class="flow-dot"><span>02</span></div><div class="flow-body"><h3>Analisar</h3><p>Cruzar informações e identificar o que realmente importa em meio ao ruído.</p></div></div>
+        <div class="flow-step"><div class="flow-dot"><span>03</span></div><div class="flow-body"><h3>Decidir</h3><p>Transformar análise em direção clara sobre o que precisa ser feito.</p></div></div>
+        <div class="flow-step"><div class="flow-dot"><span>04</span></div><div class="flow-body"><h3>Executar</h3><p>Agir automaticamente sobre o que foi decidido, sem depender de intervenção manual.</p></div></div>
+        <div class="flow-step"><div class="flow-dot"><span>05</span></div><div class="flow-body"><h3>Resolver</h3><p>Fechar o ciclo: o problema identificado se torna um problema resolvido.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4 — VISÃO (dark) -->
+  <section class="vision-dark theme-dark-section fade-edges" id="visao">
+    <div class="wrap">
+      <div class="eyebrow">Nossa visão</div>
+      <h2 class="vision-mask-text">
+        <span class="m-line"><span>A tecnologia deve trabalhar</span></span><br>
+        <span class="m-line"><span>para as pessoas.</span></span>
+      </h2>
+      <p class="section-text" style="margin-top:32px;">Acreditamos que o futuro da tecnologia não está em adicionar mais ferramentas à rotina das empresas. Está em criar sistemas capazes de assumir o trabalho repetitivo, compreender problemas e ajudar as pessoas a tomar decisões melhores.</p>
+      <div class="vision-grid" id="visionGrid">
+        <div class="vision-cell"><span class="dot"></span></div>
+        <div class="vision-cell"><span class="dot"></span></div>
+        <div class="vision-cell hub"><span class="dot"></span></div>
+        <div class="vision-cell"><span class="dot"></span></div>
+        <div class="vision-cell"><span class="dot"></span></div>
+        <div class="vision-cell"><span class="dot"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 5 — ECOSSISTEMA -->
+  <section class="eco-section">
+    <div class="wrap">
+      <div class="section-head center">
+        <div class="eyebrow">Um ecossistema em construção</div>
+        <h2>Uma empresa.<br>Muitas soluções.</h2>
+        <p class="section-text">A Pugli Systems está construindo um ecossistema de produtos especializados, cada um criado para resolver diferentes categorias de problemas.</p>
+      </div>
+      <div class="eco-wrap" id="ecoWrap">
+        <div class="eco-center"><strong>PUGLI</strong><strong style="margin-top:-6px;">SYSTEMS</strong><span>Ecossistema</span></div>
+        <div class="eco-satellites">
+          <div class="eco-card live reveal"><div class="pulse"></div><div class="tag">COGNI</div><p>Automação e resolução inteligente</p></div>
+          <div class="eco-card soon reveal"><div class="pulse"></div><div class="tag">Em breve</div><p>Novas soluções</p></div>
+          <div class="eco-card soon reveal"><div class="pulse"></div><div class="tag">Em breve</div><p>Novas soluções</p></div>
+          <div class="eco-card soon reveal"><div class="pulse"></div><div class="tag">Em breve</div><p>Novas soluções</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 6 — COGNI (cinematic) -->
+  <section class="cogni-pin theme-dark-section fade-edges" id="cogni">
+    <div class="cogni-title-card" id="cogniTitleCard">
+      <div class="eyebrow">Nossa primeira solução</div>
+      <h2>COGNI</h2>
+    </div>
+    <div class="cogni-stage" id="cogniStage">
+      <div class="cogni-card">
+        <div class="greet">Bom dia.</div>
+        <div class="greet-sub">Encontrei 7 situações que precisam de atenção.</div>
+        <div class="cogni-list" id="cogniList">
+          <div class="cogni-item"><span class="ic">💰</span> R$ 3.240 em cobranças atrasadas</div>
+          <div class="cogni-item"><span class="ic">📄</span> 4 contratos próximos do vencimento</div>
+          <div class="cogni-item"><span class="ic">🟡</span> 8 orçamentos aguardando resposta</div>
+          <div class="cogni-item"><span class="ic">💰</span> R$ 1.850 em serviços ainda não cobrados</div>
+        </div>
+        <button class="cogni-resolve" id="cogniResolve">Resolver automaticamente</button>
+      </div>
+      <p class="cogni-caption">Inteligência para resolver problemas empresariais — um produto da Pugli Systems</p>
+      <div style="text-align:center;margin-top:26px;">
+        <a href="cogni.html" class="btn btn-outline-dark">Visitar o site da Cogni <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 7 — PILARES -->
+  <section class="section" id="empresa">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Nosso jeito de construir</div>
+        <h2>Quatro ideias guiam cada decisão.</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar reveal"><svg class="picon" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="12" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17" r="3" fill="currentColor"/></svg><h3>Simplicidade</h3><p>Tecnologia complexa por trás. Experiência simples na frente.</p></div>
+        <div class="pillar reveal"><svg class="picon" viewBox="0 0 34 34" fill="none"><circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="2"/><circle cx="22" cy="22" r="6" stroke="currentColor" stroke-width="2"/><line x1="16" y1="16" x2="18" y2="18" stroke="currentColor" stroke-width="2"/></svg><h3>Inteligência</h3><p>Sistemas capazes de compreender contexto e tomar decisões.</p></div>
+        <div class="pillar reveal"><svg class="picon" viewBox="0 0 34 34" fill="none"><path d="M8 17a9 9 0 0 1 15-6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M26 17a9 9 0 0 1-15 6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M23 7v4h-4M11 27v-4h4" stroke="currentColor" stroke-width="2" fill="none"/></svg><h3>Automação</h3><p>Menos trabalho repetitivo. Mais tempo para o que realmente importa.</p></div>
+        <div class="pillar reveal"><svg class="picon" viewBox="0 0 34 34" fill="none"><path d="M6 24l7-9 6 5 9-12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 8h6v6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Resultado</h3><p>Tecnologia precisa produzir impacto real.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 8 — FUTURO -->
+  <section class="section future">
+    <div class="future-blob blob-a" id="blobA"></div>
+    <div class="future-blob blob-b" id="blobB"></div>
+    <div class="wrap">
+      <div class="eyebrow">O futuro</div>
+      <h2 class="reveal">O futuro não é ter mais tecnologia.<br>É precisar de menos esforço para fazer mais.</h2>
+      <p class="section-text reveal">Estamos construindo sistemas que trabalham junto com as pessoas, entendem o contexto e transformam complexidade em ação.</p>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 9 — PUGLI + COGNI -->
+  <section class="chain-section theme-dark-section fade-edges">
+    <div class="wrap" style="text-align:center;">
+      <div class="chain" id="chainList">
+        <div class="chain-node primary">PUGLI SYSTEMS</div>
+        <div class="chain-gap"><span></span></div>
+        <div class="chain-node accent">COGNI</div>
+        <div class="chain-gap"><span></span></div>
+        <div class="chain-node">Problemas resolvidos</div>
+      </div>
+      <p class="section-text" style="margin:40px auto 0;text-align:center;">A Cogni é apenas o começo. A Pugli Systems continuará criando soluções para diferentes desafios do mundo empresarial.</p>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 10 — CTA FINAL -->
+  <section class="cta-final theme-dark-section fade-top">
+    <div class="cta-glow"></div>
+    <div class="wrap">
+      <h2 class="reveal">Estamos apenas começando.</h2>
+      <p class="section-text reveal">A Pugli Systems está construindo uma nova geração de sistemas inteligentes para resolver problemas reais.</p>
+      <div class="hero-ctas reveal">
+        <a href="cogni.html" class="btn btn-glow">Conheça a Cogni <span class="btn-arrow">→</span></a>
+        <a href="#contato" class="btn btn-outline-dark">Fale com a Pugli <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#topo" class="logo">
+          <svg class="logo-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#146EF5"/>
+            <path d="M22 46V18h13c6.6 0 11 4.2 11 10.2S41.6 38 35 38h-6.5v8z" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" fill="none"/>
+            <circle cx="42" cy="24" r="2.6" fill="#FFFFFF"/>
+          </svg>
+          PUGLI SYSTEMS
+        </a>
+        <p>Tecnologia para resolver problemas reais.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Empresa</h4><a href="#empresa">Empresa</a><a href="#solucoes">Soluções</a><a href="#visao">Nossa visão</a></div>
+        <div class="footer-col"><h4>Produto</h4><a href="cogni.html">Cogni</a><a href="#contato">Contato</a></div>
+        <div class="footer-col"><h4>Redes</h4><a href="#" rel="noopener">LinkedIn</a><a href="#" rel="noopener">GitHub</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Pugli Systems. Todos os direitos reservados.</span>
+      <div class="social">
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="9" width="4" height="12" fill="currentColor"/><circle cx="4" cy="4" r="2.2" fill="currentColor"/><path d="M10 21V9h4v1.8C15 9.6 16.6 9 18.1 9 21 9 22 11 22 14v7h-4v-6.3c0-1.5-.6-2.4-1.9-2.4-1 0-1.7.7-2 1.4-.1.3-.1.6-.1 1V21h-4z" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.9 9.6.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.3-3.4-1.3-.5-1.1-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.3-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.5-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.8v2.6c0 .3.2.6.7.5 4-1.3 6.9-5.1 6.9-9.6C22 6.6 17.5 2 12 2z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

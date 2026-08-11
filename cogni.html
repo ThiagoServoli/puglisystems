@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cogni — Inteligência que trabalha para sua empresa</title>
+<meta name="description" content="A Cogni acompanha sua operação, identifica problemas, encontra oportunidades e executa tarefas automaticamente para sua empresa.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cogni — Inteligência que trabalha para sua empresa">
+<meta property="og:description" content="A Cogni acompanha sua operação, identifica problemas, encontra oportunidades e executa tarefas automaticamente para sua empresa.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="assets/img/cogni-logo-full-3000.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050505">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/cogni-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/cogni.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div class="concrete"></div>
+<div class="spotlight" id="spotlight"></div>
+
+<header id="site-header">
+  <div class="wrap">
+    <a href="#topo" class="logo-lockup" aria-label="Cogni — página inicial">
+      <svg class="logo-mark" viewBox="0 0 256 256" aria-hidden="true">
+        <rect width="256" height="256" rx="52" fill="#0A0A0A"/>
+        <path d="M180 84c-14.6-20.4-38.8-32-64-32-46.4 0-84 37.6-84 84s37.6 84 84 84c26.6 0 51.2-12.6 66.4-34" fill="none" stroke="#39FF88" stroke-width="20" stroke-linecap="round"/>
+        <circle cx="190" cy="176" r="11" fill="#39FF88"/>
+      </svg>
+      <span class="logo-text"><span class="name">COGNI</span><span class="tag">uma solução Pugli Systems</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#o-que-faz">O que faz</a>
+      <a href="#seguranca">Segurança</a>
+    </nav>
+    <div class="header-right" style="display:flex;align-items:center;gap:20px;">
+      <a href="#contato" class="btn btn-outline">Quero conhecer</a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#como-funciona" class="mnav-link">Como funciona</a>
+  <a href="#o-que-faz" class="mnav-link">O que faz</a>
+  <a href="#seguranca" class="mnav-link">Segurança</a>
+  <a href="#contato" class="btn btn-green mnav-link">Quero conhecer</a>
+</div>
+
+<main id="topo">
+
+  <!-- HERO -->
+  <section class="hero">
+    <svg class="hero-graffiti" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <text x="120" y="740" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="220" fill="#0F1410" opacity=".5" transform="rotate(-4 120 740)">COGNI</text>
+      <circle cx="1040" cy="150" r="70" fill="none" stroke="#19C96B" stroke-width="2.5" opacity=".5"/>
+      <circle cx="1040" cy="150" r="86" fill="none" stroke="#19C96B" stroke-width="1.2" opacity=".3"/>
+      <path d="M120 130 C 220 90, 300 170, 410 120" fill="none" stroke="#39FF88" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <path d="M395 108 l 22 6 l -8 22" fill="none" stroke="#39FF88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+      <path d="M60 430 q 40 -18 78 2" fill="none" stroke="#F5F5F5" stroke-width="2" stroke-linecap="round" opacity=".18"/>
+      <path d="M1080 520 q -60 30 -30 90" fill="none" stroke="#39FF88" stroke-width="2.5" stroke-linecap="round" opacity=".4"/>
+      <path d="M1010 660 q 90 20 130 -20" fill="none" stroke="#F5F5F5" stroke-width="1.6" stroke-linecap="round" opacity=".15"/>
+    </svg>
+    <div class="wrap">
+      <div class="hero-content">
+        <div class="eyebrow">UMA SOLUÇÃO PUGLI SYSTEMS</div>
+        <h1 class="hero-title">
+          <span class="word"><span>SUA</span></span> <span class="word"><span>EMPRESA</span></span><br>
+          <span class="word"><span>NÃO</span></span> <span class="word"><span>PARA.</span></span><br>
+          <span class="word"><span>A</span></span> <span class="word"><b class="accent"><span>COGNI</span></b></span> <span class="word"><span>TAMBÉM</span></span> <span class="word"><span>NÃO.</span></span>
+        </h1>
+        <p class="hero-sub">Uma inteligência digital que acompanha sua operação, encontra o que precisa ser resolvido e executa o trabalho por você.</p>
+        <div class="hero-ctas">
+          <a href="#contato" class="btn btn-green">Quero conhecer a Cogni <span class="btn-arrow">→</span></a>
+          <a href="#como-funciona" class="btn btn-outline">Ver como funciona <span class="btn-arrow">↓</span></a>
+        </div>
+        <div class="scroll-cue">
+          <span>role para explorar</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="#39FF88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O PROBLEMA -->
+  <section class="section concrete-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">O TRABALHO QUE NINGUÉM VÊ</div>
+        <h2>Sua empresa está cheia de coisas acontecendo.<br>E alguém precisa cuidar delas.</h2>
+        <p class="section-text">WhatsApp, e-mails, planilhas, clientes, contratos, pagamentos, documentos, tarefas, pedidos, orçamentos — tudo pedindo atenção ao mesmo tempo.</p>
+      </div>
+      <div class="chaos-visual" id="chaosVisual">
+        <div class="chaos-chip" style="left:4%;top:6%;">WhatsApp<span class="marker">responder depois</span></div>
+        <div class="chaos-chip" style="left:30%;top:34%;">E-mails<span class="marker">ver isso depois</span></div>
+        <div class="chaos-chip" style="left:56%;top:4%;">Contratos<span class="marker">renovar contrato</span></div>
+        <div class="chaos-chip" style="left:46%;top:66%;">Pagamentos<span class="marker">conferir pagamento</span></div>
+        <div class="chaos-chip" style="left:74%;top:52%;">Orçamentos<span class="marker">enviar proposta</span></div>
+        <div class="chaos-chip" style="left:8%;top:70%;">Clientes<span class="marker">retornar cliente</span></div>
+        <div class="chaos-chip" style="left:82%;top:10%;">Planilhas</div>
+        <div class="chaos-chip" style="left:62%;top:82%;">Tarefas<span class="marker">cobrar amanhã</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMAÇÃO -->
+  <section class="section concrete-bg" id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">A TRANSFORMAÇÃO</div>
+        <h2>No centro de tudo isso, entra a Cogni.</h2>
+      </div>
+      <div class="flow-dark" id="flowDark">
+        <div class="flow-dark-fill"></div>
+        <div class="flow-dark-step"><div class="flow-dark-dot"><span></span></div><div class="flow-dark-label">Entende</div></div>
+        <div class="flow-dark-step"><div class="flow-dark-dot"><span></span></div><div class="flow-dark-label">Identifica</div></div>
+        <div class="flow-dark-step"><div class="flow-dark-dot"><span></span></div><div class="flow-dark-label">Age</div></div>
+        <div class="flow-dark-step"><div class="flow-dark-dot"><span></span></div><div class="flow-dark-label">Acompanha</div></div>
+      </div>
+      <div class="chaos-result reveal">O caos vira <span class="g">ação.</span></div>
+    </div>
+  </section>
+
+  <!-- NÃO É CHATBOT -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">NÃO É UM CHATBOT</div>
+        <h2>Você não precisa perguntar para a Cogni.<br>Ela encontra o que precisa ser feito.</h2>
+      </div>
+      <div class="compare-grid">
+        <div class="compare-card reveal">
+          <div class="label">Chatbot</div>
+          <p class="msg"><span class="dim-dot"></span>"Olá! Como posso ajudar?"</p>
+        </div>
+        <div class="compare-card active reveal">
+          <div class="label">Cogni</div>
+          <p class="msg"><span class="dim-dot"></span>"Encontrei 7 situações que precisam da sua atenção. 4 já foram resolvidas automaticamente."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO A COGNI TRABALHA -->
+  <section class="section concrete-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">COMO A COGNI TRABALHA</div>
+        <h2>Você conecta.<br>A Cogni cuida do resto.</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal"><div class="num">01 — CONECTA</div><h3>Conecta</h3><p>A Cogni se conecta às ferramentas que sua empresa já utiliza.</p></div>
+        <div class="step-card reveal"><div class="num">02 — ENTENDE</div><h3>Entende</h3><p>Ela interpreta informações, processos, regras e contexto.</p></div>
+        <div class="step-card reveal"><div class="num">03 — AGE</div><h3>Age</h3><p>Executa tarefas e automações automaticamente.</p></div>
+        <div class="step-card reveal"><div class="num">04 — ACOMPANHA</div><h3>Acompanha</h3><p>Monitora o que aconteceu e avisa quando sua decisão é necessária.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UM DIA COM A COGNI -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">UM DIA COM A COGNI</div>
+        <h2>Enquanto você trabalha,<br>a Cogni trabalha também.</h2>
+      </div>
+      <div class="day-timeline">
+        <div class="day-item"><div class="day-dot"></div><div class="day-time">08:02</div><div class="day-body"><div class="found">Identificou 3 cobranças atrasadas.</div><div class="action">Lembretes enviados automaticamente.</div></div></div>
+        <div class="day-item"><div class="day-dot"></div><div class="day-time">08:15</div><div class="day-body"><div class="found">Encontrou 5 orçamentos sem resposta.</div><div class="action">Follow-up iniciado.</div></div></div>
+        <div class="day-item"><div class="day-dot"></div><div class="day-time">09:40</div><div class="day-body"><div class="found">Detectou um contrato próximo do vencimento.</div><div class="action">Responsável notificado.</div></div></div>
+        <div class="day-item"><div class="day-dot"></div><div class="day-time">11:27</div><div class="day-body"><div class="found">Encontrou serviços realizados ainda não cobrados.</div><div class="action">Processo de cobrança iniciado.</div></div></div>
+        <div class="day-item"><div class="day-dot"></div><div class="day-time">14:12</div><div class="day-body"><div class="found">Identificou uma oportunidade comercial.</div><div class="action">Tarefa criada para o responsável.</div></div></div>
+        <div class="day-item"><div class="day-dot"></div><div class="day-time">16:45</div><div class="day-body"><div class="found">Resumo do dia gerado.</div><div class="action">Tudo organizado para você.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE ELA FAZ -->
+  <section class="section concrete-bg" id="o-que-faz">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">O QUE ELA FAZ</div>
+        <h2>Tudo aquilo que não deveria depender de você.</h2>
+      </div>
+      <div class="tasks-grid">
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M17 6.5c0-1.9-2.2-3-5-3s-5 1.4-5 3.4c0 4 10 2 10 6.1 0 2-2.2 3.4-5 3.4s-5-1.1-5-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><h3>Cobranças</h3><p>Identifica clientes inadimplentes e inicia ações de cobrança.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M6 3h9l5 5v13H6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Orçamentos</h3><p>Encontra propostas sem resposta e acompanha os contatos.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><h3>Contratos</h3><p>Acompanha vencimentos e cria alertas.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M3 17l4-6 4 3 5-8 5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Financeiro</h3><p>Identifica situações que precisam de atenção.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 1 0-6.3 15.4L3 21l3-1.6A9 9 0 0 0 12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><h3>WhatsApp</h3><p>Interpreta informações e transforma conversas em ações.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M4 6h11l5 4v9H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 6V4h7l2 2" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><h3>Documentos</h3><p>Organiza informações e identifica pendências.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 12l2.5 2.5L16 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Tarefas</h3><p>Cria tarefas automaticamente.</p></div>
+        <div class="task-card reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z" stroke="currentColor" stroke-width="1.6"/><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg><h3>Oportunidades</h3><p>Identifica oportunidades comerciais.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COGNI TOMA AÇÃO -->
+  <section class="section">
+    <div class="wrap" style="text-align:center;">
+      <div class="section-head center">
+        <div class="eyebrow">A COGNI TOMA AÇÃO</div>
+        <h2>Não basta encontrar o problema.<br>É preciso fazer alguma coisa.</h2>
+      </div>
+      <div class="action-chain" id="actionChain">
+        <div class="action-label">Problema encontrado</div>
+        <div class="action-node">Cliente em atraso</div>
+        <div class="action-gap"><span></span></div>
+        <div class="action-label">Decisão</div>
+        <div class="action-node">Enviar lembrete</div>
+        <div class="action-gap"><span></span></div>
+        <div class="action-label">Ação</div>
+        <div class="action-node accent">Mensagem enviada</div>
+        <div class="action-gap"><span></span></div>
+        <div class="action-label">Resultado</div>
+        <div class="action-node">Cliente respondeu</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNCIONÁRIO DIGITAL -->
+  <section class="section concrete-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">PENSE NA COGNI COMO PARTE DA EQUIPE</div>
+        <h2>Um funcionário digital que nunca dorme.</h2>
+        <p class="section-text">A Cogni acompanha a operação continuamente. Ela encontra tarefas, identifica problemas, executa ações e mantém você informado sobre aquilo que realmente precisa da sua atenção.</p>
+      </div>
+      <div class="employee-visual">
+        <div class="employee-feed">
+          <div class="feed-row reveal"><span class="fdot"></span><b>Tarefa criada</b> — follow-up de orçamento</div>
+          <div class="feed-row reveal"><span class="fdot"></span><b>Alerta enviado</b> — contrato vence em 5 dias</div>
+          <div class="feed-row reveal"><span class="fdot"></span><b>Cobrança iniciada</b> — cliente em atraso</div>
+          <div class="feed-row reveal"><span class="fdot"></span><b>Resumo gerado</b> — atividades do dia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD / INTERFACE DO PRODUTO -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <div class="eyebrow">A INTERFACE DA COGNI</div>
+        <h2>Uma central de atividades inteligentes.</h2>
+      </div>
+      <div class="dash-wrap">
+        <div class="dash-greet">
+          <h3>Bom dia, Thiago.</h3>
+          <p>A sua empresa está em movimento.</p>
+        </div>
+        <div class="dash-stats">
+          <div class="dash-stat reveal"><div class="n">7</div><div class="l">Situações encontradas</div></div>
+          <div class="dash-stat reveal"><div class="n">4</div><div class="l">Resolvidas automaticamente</div></div>
+          <div class="dash-stat reveal"><div class="n">3</div><div class="l">Aguardando sua decisão</div></div>
+          <div class="dash-stat reveal"><div class="n">R$ 5.090</div><div class="l">Em oportunidades identificadas</div></div>
+        </div>
+        <div class="dash-timeline">
+          <div class="dash-row reveal"><div class="t">08:02</div><div class="d">Cobrança identificada.</div></div>
+          <div class="dash-row reveal"><div class="t">08:05</div><div class="d">Mensagem enviada.</div></div>
+          <div class="dash-row reveal"><div class="t">09:40</div><div class="d">Orçamento sem resposta encontrado.</div></div>
+          <div class="dash-row reveal"><div class="t">09:42</div><div class="d">Follow-up iniciado.</div></div>
+          <div class="dash-row reveal"><div class="t">11:27</div><div class="d">Contrato próximo do vencimento.</div></div>
+        </div>
+        <p class="dash-note">Interface ilustrativa — dados fictícios, apenas para demonstração.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTELIGÊNCIA -->
+  <section class="section concrete-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">INTELIGÊNCIA</div>
+        <h2>Ela aprende como sua empresa funciona.</h2>
+        <p class="section-text">A Cogni entende padrões, regras, processos e contexto para tornar suas automações cada vez mais úteis — sempre dentro do que for configurado com sua equipe.</p>
+      </div>
+      <div class="intel-visual">
+        <span class="intel-chip reveal">Padrões de cobrança</span>
+        <span class="intel-chip reveal">Regras da operação</span>
+        <span class="intel-chip reveal">Contexto dos contratos</span>
+        <span class="intel-chip reveal">Histórico de conversas</span>
+        <span class="intel-chip reveal">Fluxo de tarefas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTROLE -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">CONTROLE</div>
+        <h2>Você decide o quanto a Cogni pode fazer.</h2>
+      </div>
+      <div class="control-levels">
+        <div class="control-level reveal"><div class="lv">Observar</div><p>A Cogni encontra problemas e informa você.</p></div>
+        <div class="control-level reveal"><div class="lv">Sugerir</div><p>A Cogni recomenda o que deveria ser feito.</p></div>
+        <div class="control-level reveal"><div class="lv">Executar</div><p>A Cogni realiza automaticamente ações previamente autorizadas.</p></div>
+      </div>
+      <div class="slider-block reveal">
+        <div class="slider-labels">
+          <span id="sliderLabelLeft" class="active-label">Mais controle humano</span>
+          <span id="sliderLabelRight">Mais automação</span>
+        </div>
+        <input type="range" class="auto-slider" id="autoSlider" min="0" max="100" value="35" aria-label="Nível de autonomia da Cogni">
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGURANÇA -->
+  <section class="section concrete-bg" id="seguranca">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">SEGURANÇA</div>
+        <h2>Inteligência sem perder o controle.</h2>
+      </div>
+      <div class="security-grid">
+        <div class="security-item reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><div><h3>Controle de permissões</h3><p>Você define exatamente o que a Cogni pode acessar e executar.</p></div></div>
+        <div class="security-item reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg><div><h3>Histórico de ações</h3><p>Toda ação executada fica registrada e disponível para consulta.</p></div></div>
+        <div class="security-item reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.6"/></svg><div><h3>Proteção de dados</h3><p>As informações da sua empresa são tratadas com controle de acesso.</p></div></div>
+        <div class="security-item reveal"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l3 8 4-16 3 8h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Transparência</h3><p>Você sempre sabe o que a Cogni encontrou e o que ela fez a respeito.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section class="section result-section">
+    <div class="wrap">
+      <h2>Menos coisas para lembrar.<br>Menos tarefas para acompanhar.<br>Mais tempo para fazer o que importa.</h2>
+      <p class="section-text" style="margin:24px auto 0;text-align:center;">A Cogni existe para tirar o trabalho operacional repetitivo do caminho e deixar sua equipe focada no que realmente precisa de pessoas.</p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" id="contato">
+    <svg class="cta-spray" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="150" cy="120" r="120" fill="none" stroke="#19C96B" stroke-width="2" opacity=".3"/>
+      <circle cx="1080" cy="580" r="160" fill="none" stroke="#39FF88" stroke-width="1.5" opacity=".25"/>
+      <path d="M80 560 q 60 -40 130 0" fill="none" stroke="#39FF88" stroke-width="2.5" stroke-linecap="round" opacity=".3"/>
+      <path d="M1000 90 q -70 30 -30 100" fill="none" stroke="#F5F5F5" stroke-width="1.5" stroke-linecap="round" opacity=".15"/>
+    </svg>
+    <div class="wrap">
+      <h2 class="reveal">Pare de correr atrás<br>das coisas.<br><span style="color:var(--green);">Deixe a Cogni correr por você.</span></h2>
+      <p class="section-text reveal">Sua empresa já tem trabalho suficiente. Deixe a Cogni cuidar do que pode ser automatizado.</p>
+      <div class="hero-ctas reveal">
+        <a href="mailto:contato@pugli.systems" class="btn btn-green">Quero conhecer a Cogni <span class="btn-arrow">→</span></a>
+        <a href="mailto:contato@pugli.systems" class="btn btn-outline">Falar com a equipe</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#topo" class="logo-lockup">
+          <svg class="logo-mark" viewBox="0 0 256 256" aria-hidden="true">
+            <rect width="256" height="256" rx="52" fill="#0A0A0A"/>
+            <path d="M180 84c-14.6-20.4-38.8-32-64-32-46.4 0-84 37.6-84 84s37.6 84 84 84c26.6 0 51.2-12.6 66.4-34" fill="none" stroke="#39FF88" stroke-width="20" stroke-linecap="round"/>
+            <circle cx="190" cy="176" r="11" fill="#39FF88"/>
+          </svg>
+          <span class="logo-text"><span class="name">COGNI</span></span>
+        </a>
+        <p>Inteligência que trabalha para sua empresa.</p>
+        <a href="index.html" class="pugli-link">Uma solução Pugli Systems →</a>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Produto</h4><a href="#como-funciona">Como funciona</a><a href="#o-que-faz">O que fazemos</a><a href="#seguranca">Segurança</a><a href="#contato">Contato</a></div>
+        <div class="footer-col"><h4>Empresa</h4><a href="index.html">Pugli Systems</a></div>
+        <div class="footer-col"><h4>Redes</h4><a href="#" rel="noopener">LinkedIn</a><a href="#" rel="noopener">Instagram</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Pugli Systems. Todos os direitos reservados.</span>
+      <div class="social">
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="9" width="4" height="12" fill="currentColor"/><circle cx="4" cy="4" r="2.2" fill="currentColor"/><path d="M10 21V9h4v1.8C15 9.6 16.6 9 18.1 9 21 9 22 11 22 14v7h-4v-6.3c0-1.5-.6-2.4-1.9-2.4-1 0-1.7.7-2 1.4-.1.3-.1.6-.1 1V21h-4z" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/cogni.js" defer></script>
+</body>
+</html>
